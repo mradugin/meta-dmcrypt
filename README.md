@@ -70,3 +70,7 @@ layer with an initramfs and an additional encrypted partition.
 
 Generate keys with `head -c 32 /dev/urandom > rootfs_key` and keep them out of
 version control.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
